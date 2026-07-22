@@ -1,0 +1,126 @@
+无法解析股票代码: 医药行业：2024年&2025Q1总结：业绩持续探底，Q2有望企稳回升.pdf
+无法解析股票代码: 药生物行业跟踪周报：CXO及科研服务景气度回暖，建议关注药明康德、奥浦迈等.pdf
+2026-04-23 04:05:50 | INFO     | ============================================================
+2026-04-23 04:05:50 | INFO     | 处理完成统计
+2026-04-23 04:05:50 | INFO     | ============================================================
+2026-04-23 04:05:50 | INFO     | core_performance: 1138 条记录
+2026-04-23 04:05:50 | INFO     | balance_sheet: 1061 条记录
+2026-04-23 04:05:50 | INFO     | income_sheet: 1076 条记录
+2026-04-23 04:05:50 | INFO     | cash_flow: 1018 条记录
+2026-04-23 04:05:50 | INFO     | 总记录数: 4293
+2026-04-23 04:05:50 | INFO     | 总耗时: 33998.5 秒
+2026-04-23 04:05:50 | INFO     | 保存数据到数据库...
+2026-04-23 04:05:51 | INFO     | 数据库连接初始化成功
+数据库操作失败，已回滚: (pymysql.err.OperationalError) (1241, 'Operand should contain 1 column(s)')
+[SQL: INSERT INTO balance_sheet (stock_code, stock_abbr, report_year, report_period, asset_cash_and_cash_equivalents, asset_notes_receivable, asset_accounts_receivable, asset_prepayments, asset_other_receivables, asset_inventory, asset_other_current_assets, asset_total_current_assets, asset_long_term_equity_investment, asset_fixed_assets, asset_construction_in_progress, asset_intangible_assets, asset_goodwill, asset_long_term_prepaid_expenses, asset_deferred_tax_assets, asset_other_non_current_assets, asset_total_non_current_assets, asset_total_assets, liability_short_term_borrowing, liability_notes_payable, liability_accounts_payable, liability_advance_receipts, liability_contract_liabilities, liability_employee_compensation_payable, liability_taxes_payable, liability_other_payables, liability_other_current_liabilities, liability_total_current_liabilities, liability_long_term_borrowing, liability_bonds_payable, liability_long_term_payables, liability_deferred_tax_liabilities, liability_other_non_current_liabilities, liability_total_non_current_liabilities, liability_total_liabilities, equity_paid_in_capital, equity_capital_reserve, equity_surplus_reserve, equity_undistributed_profit, equity_minority_interest, equity_total_owners_equity, equity_total_liabilities_and_equity, batch_id, etl_batch_id, etl_source_file, etl_extracted_at, etl_updated_at, etl_extraction_method, data_quality_score, created_at, updated_at) VALUES (%(stock_code)s, %(stock_abbr)s, %(report_year)s, %(report_period)s, %(asset_cash_and_cash_equivalents)s, %(asset_notes_receivable)s, %(asset_accounts_receivable)s, %(asset_prepayments)s, %(asset_other_receivables)s, %(asset_inventory)s, %(asset_other_current_assets)s, %(asset_total_current_assets)s, %(asset_long_term_equity_investment)s, %(asset_fixed_assets)s, %(asset_construction_in_progress)s, %(asset_intangible_assets)s, %(asset_goodwill)s, %(asset_long_term_prepaid_expenses)s, %(asset_deferred_tax_assets)s, %(asset_other_non_current_assets)s, %(asset_total_non_current_assets)s, %(asset_total_assets)s, %(liability_short_term_borrowing)s, %(liability_notes_payable)s, %(liability_accounts_payable)s, %(liability_advance_receipts)s, %(liability_contract_liabilities)s, %(liability_employee_compensation_payable)s, %(liability_taxes_payable)s, %(liability_other_payables)s, %(liability_other_current_liabilities)s, %(liability_total_current_liabilities)s, %(liability_long_term_borrowing)s, %(liability_bonds_payable)s, %(liability_long_term_payables)s, %(liability_deferred_tax_liabilities)s, %(liability_other_non_current_liabilities)s, %(liability_total_non_current_liabilities)s, %(liability_total_liabilities)s, %(equity_paid_in_capital)s, %(equity_capital_reserve)s, %(equity_surplus_reserve)s, %(equity_undistributed_profit)s, %(equity_minority_interest)s, %(equity_total_owners_equity)s, %(equity_total_liabilities_and_equity)s, %(batch_id)s, %(etl_batch_id)s, %(etl_source_file)s, %(etl_extracted_at)s, %(etl_updated_at)s, %(etl_extraction_method)s, %(data_quality_score)s, %(created_at)s, %(updated_at)s)]
+[parameters: {'stock_code': '000756', 'stock_abbr': '2024年年报业绩点评', 'report_year': 2024, 'report_period': '2024FY', 'asset_cash_and_cash_equivalents': [8555.0, 8259.25, 9595.34, 11176.72], 'asset_notes_receivable': None, 'asset_accounts_receivable': [2265.74, 1910.6, 2357.44, 2855.2], 'asset_prepayments': [130.18, 163.07, 180.02, 203.49], 'asset_other_receivables': [163.72, 166.02, 183.83, 206.57], 'asset_inventory': [1539.79, 2022.22, 2239.22, 2516.11], 'asset_other_current_assets': [1638.62, 1188.83, 1534.39, 1890.77], 'asset_total_current_assets': [12611.37, 12215.1, 13449.32, 14927.47], 'asset_long_term_equity_investment': None, 'asset_fixed_assets': [4056.37, 3955.85, 3853.98, 3750.75], 'asset_construction_in_progress': None, 'asset_intangible_assets': [1141.79, 1055.77, 968.4, 879.69], 'asset_goodwill': None, 'asset_long_term_prepaid_expenses': None, 'asset_deferred_tax_assets': [2479.07, 2508.08, 2537.1, 2566.11], 'asset_other_non_current_assets': None, 'asset_total_non_current_assets': [5865.1, 4867.68, 5386.46, 6011.66], 'asset_total_assets': [12611.37, 12215.1, 13449.32, 14927.47], 'liability_short_term_borrowing': [5490.86, 4393.97, 4813.28, 5339.01], 'liability_notes_payable': None, 'liability_accounts_payable': [2816.96, 2808.51, 3100.43, 3504.58], 'liability_advance_receipts': None, 'liability_contract_liabilities': [658.04, 708.04, 758.04, 808.04], 'liability_employee_compensation_payable': [564.67, 813.18, 900.44, 1011.79], 'liability_taxes_payable': [103.14, 118.04, 140.72, 167.76], 'liability_other_payables': [4268.15, 2872.75, 3154.79, 3519.18], 'liability_other_current_liabilities': None, 'liability_total_current_liabilities': [12611.37, 12215.1, 13449.32, 14927.47], 'liability_long_term_borrowing': [374.24, 473.71, 573.18, 672.65], 'liability_bonds_payable': None, 'liability_long_term_payables': None, 'liability_deferred_tax_liabilities': None, 'liability_other_non_current_liabilities': None, 'liability_total_non_current_liabilities': [1492.62, 1610.66, 1751.38, 1919.14], 'liability_total_liabilities': [12611.37, 12215.1, 13449.32, 14927.47], 'equity_paid_in_capital': [23.29, 23.1, 22.92, 22.73], 'equity_capital_reserve': [1141.79, 1055.77, 968.4, 879.69], 'equity_surplus_reserve': [412.22, 368.89, 325.56, 282.23], 'equity_undistributed_profit': [2479.07, 2508.08, 2537.1, 2566.11], 'equity_minority_interest': [328.19, 327.66, 327.13, 326.6], 'equity_total_owners_equity': [5253.65, 5736.76, 6311.48, 6996.67], 'equity_total_liabilities_and_equity': None, 'batch_id': None, 'etl_batch_id': None, 'etl_source_file': None, 'etl_extracted_at': None, 'etl_updated_at': None, 'etl_extraction_method': None, 'data_quality_score': None, 'created_at': datetime.datetime(2026, 4, 23, 4, 5, 53, 259824), 'updated_at': datetime.datetime(2026, 4, 23, 4, 5, 53, 259824)}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 782, in _read_packet
+    packet.raise_for_error()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1241, 'Operand should contain 1 column(s)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\上市公司财报“智能问数”助手\scripts\run_llm_etl.py", line 102, in <module>
+    main()
+  File "C:\Users\Administrator\Desktop\上市公司财报“智能问数”助手\scripts\run_llm_etl.py", line 88, in main
+    processor.save_to_database(all_data)
+  File "C:\Users\Administrator\Desktop\上市公司财报“智能问数”助手\app\services\llm\llm_etl_processor.py", line 1281, in save_to_database
+    db.commit()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\util\langhelpers.py", line 121, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\connections.py", line 782, in _read_packet
+    packet.raise_for_error()
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymysql\err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1241, 'Operand should contain 1 column(s)')
+[SQL: INSERT INTO balance_sheet (stock_code, stock_abbr, report_year, report_period, asset_cash_and_cash_equivalents, asset_notes_receivable, asset_accounts_receivable, asset_prepayments, asset_other_receivables, asset_inventory, asset_other_current_assets, asset_total_current_assets, asset_long_term_equity_investment, asset_fixed_assets, asset_construction_in_progress, asset_intangible_assets, asset_goodwill, asset_long_term_prepaid_expenses, asset_deferred_tax_assets, asset_other_non_current_assets, asset_total_non_current_assets, asset_total_assets, liability_short_term_borrowing, liability_notes_payable, liability_accounts_payable, liability_advance_receipts, liability_contract_liabilities, liability_employee_compensation_payable, liability_taxes_payable, liability_other_payables, liability_other_current_liabilities, liability_total_current_liabilities, liability_long_term_borrowing, liability_bonds_payable, liability_long_term_payables, liability_deferred_tax_liabilities, liability_other_non_current_liabilities, liability_total_non_current_liabilities, liability_total_liabilities, equity_paid_in_capital, equity_capital_reserve, equity_surplus_reserve, equity_undistributed_profit, equity_minority_interest, equity_total_owners_equity, equity_total_liabilities_and_equity, batch_id, etl_batch_id, etl_source_file, etl_extracted_at, etl_updated_at, etl_extraction_method, data_quality_score, created_at, updated_at) VALUES (%(stock_code)s, %(stock_abbr)s, %(report_year)s, %(report_period)s, %(asset_cash_and_cash_equivalents)s, %(asset_notes_receivable)s, %(asset_accounts_receivable)s, %(asset_prepayments)s, %(asset_other_receivables)s, %(asset_inventory)s, %(asset_other_current_assets)s, %(asset_total_current_assets)s, %(asset_long_term_equity_investment)s, %(asset_fixed_assets)s, %(asset_construction_in_progress)s, %(asset_intangible_assets)s, %(asset_goodwill)s, %(asset_long_term_prepaid_expenses)s, %(asset_deferred_tax_assets)s, %(asset_other_non_current_assets)s, %(asset_total_non_current_assets)s, %(asset_total_assets)s, %(liability_short_term_borrowing)s, %(liability_notes_payable)s, %(liability_accounts_payable)s, %(liability_advance_receipts)s, %(liability_contract_liabilities)s, %(liability_employee_compensation_payable)s, %(liability_taxes_payable)s, %(liability_other_payables)s, %(liability_other_current_liabilities)s, %(liability_total_current_liabilities)s, %(liability_long_term_borrowing)s, %(liability_bonds_payable)s, %(liability_long_term_payables)s, %(liability_deferred_tax_liabilities)s, %(liability_other_non_current_liabilities)s, %(liability_total_non_current_liabilities)s, %(liability_total_liabilities)s, %(equity_paid_in_capital)s, %(equity_capital_reserve)s, %(equity_surplus_reserve)s, %(equity_undistributed_profit)s, %(equity_minority_interest)s, %(equity_total_owners_equity)s, %(equity_total_liabilities_and_equity)s, %(batch_id)s, %(etl_batch_id)s, %(etl_source_file)s, %(etl_extracted_at)s, %(etl_updated_at)s, %(etl_extraction_method)s, %(data_quality_score)s, %(created_at)s, %(updated_at)s)]
+[parameters: {'stock_code': '000756', 'stock_abbr': '2024年年报业绩点评', 'report_year': 2024, 'report_period': '2024FY', 'asset_cash_and_cash_equivalents': [8555.0, 8259.25, 9595.34, 11176.72], 'asset_notes_receivable': None, 'asset_accounts_receivable': [2265.74, 1910.6, 2357.44, 2855.2], 'asset_prepayments': [130.18, 163.07, 180.02, 203.49], 'asset_other_receivables': [163.72, 166.02, 183.83, 206.57], 'asset_inventory': [1539.79, 2022.22, 2239.22, 2516.11], 'asset_other_current_assets': [1638.62, 1188.83, 1534.39, 1890.77], 'asset_total_current_assets': [12611.37, 12215.1, 13449.32, 14927.47], 'asset_long_term_equity_investment': None, 'asset_fixed_assets': [4056.37, 3955.85, 3853.98, 3750.75], 'asset_construction_in_progress': None, 'asset_intangible_assets': [1141.79, 1055.77, 968.4, 879.69], 'asset_goodwill': None, 'asset_long_term_prepaid_expenses': None, 'asset_deferred_tax_assets': [2479.07, 2508.08, 2537.1, 2566.11], 'asset_other_non_current_assets': None, 'asset_total_non_current_assets': [5865.1, 4867.68, 5386.46, 6011.66], 'asset_total_assets': [12611.37, 12215.1, 13449.32, 14927.47], 'liability_short_term_borrowing': [5490.86, 4393.97, 4813.28, 5339.01], 'liability_notes_payable': None, 'liability_accounts_payable': [2816.96, 2808.51, 3100.43, 3504.58], 'liability_advance_receipts': None, 'liability_contract_liabilities': [658.04, 708.04, 758.04, 808.04], 'liability_employee_compensation_payable': [564.67, 813.18, 900.44, 1011.79], 'liability_taxes_payable': [103.14, 118.04, 140.72, 167.76], 'liability_other_payables': [4268.15, 2872.75, 3154.79, 3519.18], 'liability_other_current_liabilities': None, 'liability_total_current_liabilities': [12611.37, 12215.1, 13449.32, 14927.47], 'liability_long_term_borrowing': [374.24, 473.71, 573.18, 672.65], 'liability_bonds_payable': None, 'liability_long_term_payables': None, 'liability_deferred_tax_liabilities': None, 'liability_other_non_current_liabilities': None, 'liability_total_non_current_liabilities': [1492.62, 1610.66, 1751.38, 1919.14], 'liability_total_liabilities': [12611.37, 12215.1, 13449.32, 14927.47], 'equity_paid_in_capital': [23.29, 23.1, 22.92, 22.73], 'equity_capital_reserve': [1141.79, 1055.77, 968.4, 879.69], 'equity_surplus_reserve': [412.22, 368.89, 325.56, 282.23], 'equity_undistributed_profit': [2479.07, 2508.08, 2537.1, 2566.11], 'equity_minority_interest': [328.19, 327.66, 327.13, 326.6], 'equity_total_owners_equity': [5253.65, 5736.76, 6311.48, 6996.67], 'equity_total_liabilities_and_equity': None, 'batch_id': None, 'etl_batch_id': None, 'etl_source_file': None, 'etl_extracted_at': None, 'etl_updated_at': None, 'etl_extraction_method': None, 'data_quality_score': None, 'created_at': datetime.datetime(2026, 4, 23, 4, 5, 53, 259824), 'updated_at': datetime.datetime(2026, 4, 23, 4, 5, 53, 259824)}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)

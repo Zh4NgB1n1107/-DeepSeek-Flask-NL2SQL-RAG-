@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志
+logs/
+*.log
+
+# PDF和附件（太大）
+附件*/
+*.pdf
+
+# 数据文件
+*.json
+*.xlsx
+*.pkl
+
+# 图片和图表
+*.jpg
+*.png
+paper_charts/
+web_charts/
+result/
+
+# IDE
+.vscode/
+.idea/

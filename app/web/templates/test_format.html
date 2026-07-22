@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>格式测试页面</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f7fa;
+        }
+        .test-container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #333; margin-bottom: 10px; }
+        .subtitle { color: #666; margin-bottom: 30px; }
+        
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        input[type="text"] {
+            flex: 1;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        button {
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        button:hover { opacity: 0.9; }
+        
+        #result {
+            margin-top: 20px;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        .loading { color: #666; font-style: italic; }
+        .error { color: #e74c3c; }
+        .success { color: #27ae60; font-weight: 600; }
+        
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        
+        .info-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🧪 格式测试工具</h1>
+        <p class="subtitle">此页面用于验证API返回的新格式是否生效（完全无缓存）</p>
+        
+        <div class="info-box">
+            <strong>📌 测试步骤：</strong><br>
+            1. 点击"发送测试请求"<br>
+            2. 查看下方返回的Summary内容<br>
+            3. 如果看到 <strong style="color:green">"华润三九2023年年报营业收入"</strong> 则表示新格式已生效<br>
+            4. 如果还是 <strong style="color:red">"共查询到X条记录"</strong> 则说明后端有问题
+        </div>
+        
+        <div class="input-group">
+            <input type="text" id="questionInput" value="华润三九2023年营业收入是多少？" placeholder="输入测试问题">
+            <button onclick="sendTest()">发送测试请求</button>
+        </div>
+        
+        <div id="status"></div>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        async function sendTest() {
+            const question = document.getElementById('questionInput').value;
+            const statusDiv = document.getElementById('status');
+            const resultDiv = document.getElementById('result');
+            
+            statusDiv.innerHTML = '<span class="loading">⏳ 正在发送请求...</span>';
+            resultDiv.innerHTML = '';
+            
+            try {
+                const response = await fetch('/api/query', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        question: question,
+                        session_id: 'format-test-' + Date.now()
+                    })
+                });
+                
+                const data = await response.json();
+                
+                if (data.A && data.A.content) {
+                    const content = data.A.content;
+                    
+                    statusDiv.innerHTML = '<span class="success">✅ 请求成功！正在分析结果...</span>';
+                    
+                    let analysis = '<h3>📊 返回结果分析</h3>';
+                    
+                    if (content.includes('华润三九2023年年报营业收入')) {
+                        analysis += '<p class="success">✅ 新格式已生效！检测到自然语言结论</p>';
+                    } else if (content.includes('共查询到') || content.includes('根据上市公司财务报表数据库')) {
+                        analysis += '<p class="error">❌ 还是旧格式！检测到机械前缀</p>';
+                    } else {
+                        analysis += '<p>⚠️ 未识别的格式</p>';
+                    }
+                    
+                    if (content.includes('营业收入(亿元)') || content.includes('净利润(亿元)')) {
+                        analysis += '<p class="success">✅ 表格表头已中文化</p>';
+                    }
+                    
+                    if (content.includes('2023年报') || content.includes('2023年年报')) {
+                        analysis += '<p class="success">✅ 报告期已友好化显示</p>';
+                    }
+                    
+                    analysis += '<h4>📝 完整Content（前800字符）:</h4>';
+                    analysis += '<pre>' + escapeHtml(content.substring(0, 800)) + '</pre>';
+                    
+                    if (content.length > 800) {
+                        analysis += `<p><em>... (总长度: ${content.length} 字符)</em></p>`;
+                    }
+                    
+                    resultDiv.innerHTML = analysis;
+                } else {
+                    statusDiv.innerHTML = '<span class="error">❌ 返回数据异常</span>';
+                    resultDiv.innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+                }
+                
+            } catch (error) {
+                statusDiv.innerHTML = '<span class="error">❌ 请求失败: ' + error.message + '</span>';
+            }
+        }
+        
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+        
+        window.onload = function() {
+            console.log('📋 测试页面加载完成 - 无缓存模式');
+            console.log('时间戳:', new Date().toISOString());
+        };
+    </script>
+</body>
+</html>
